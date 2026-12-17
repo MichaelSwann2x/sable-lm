@@ -60,8 +60,18 @@ Observed: 0 matches.
 - Streaming stop: the test now uses a stop string that spans multiple tokens after a nonzero prefix and checks streamed chunks equal the final truncated text.
 - Docs: tokenizer round-trip wording now notes the literal special token exception; corpus rebuild instructions match the script; training defaults in `train_model` match the CLI.
 
+## GitHub publication
+
+Repository: https://github.com/MichaelSwann2x/sable-lm
+
+Observed: public repository, default branch `main`, created on 2026-12-17. Initial commit `3f0c262a7369dc4d1173469fcdd3789e5f1da55a`; remote commit SHA matched local SHA after push. Topics set: continuous-batching, from-scratch, gpt, inference-server, kv-cache, language-model, llm, machine-learning, numpy, python, tokenizer, transformer.
+
+GitHub Actions workflow `ci` run 50015578988 completed with conclusion `success` for the initial commit. Both matrix jobs passed all steps: `test (3.10)` and `test (3.14)`.
+
+The repository includes the full source, tests, scripts, corpus, trained checkpoint, sample, README, license, CI workflow, and the support artifacts in this folder.
+
 ## Gaps
 
 - No GPU path exists. All numbers are CPU only.
 - Model output is structurally play-like but not fluent prose at this size.
-- No git remote, GitHub push, or CV link was created. That needs CEO approval.
+- No prefix sharing or eviction; blocks are reserved for `max_tokens` at admission.

@@ -278,6 +278,7 @@ What was run on the delivered tree:
 - Training command above: exit 0, checkpoint saved, validation loss 3.8322, validation bits per byte 2.3776, sample written.
 - Live server on `127.0.0.1:8000` with the included checkpoint: `/health` returned 200, a subnormal-temperature request (`1e-310`) returned 200 and matched greedy output, `/v1/completions` returned a 40-token completion, a 12-token streaming request sent chunk events and `[DONE]`, `HEAD /health` returned 405, a chunked request body returned 411, and `/metrics` showed 4 completed requests and 256 free KV blocks.
 - `scripts/benchmark.py`: results in the table above; 32 of 32 requests completed and all KV blocks were free after the run.
+- GitHub Actions CI: the `ci` workflow passed on Python 3.10 and 3.14 (run 50015578988, initial commit `3f0c262`).
 
 ## Project layout
 

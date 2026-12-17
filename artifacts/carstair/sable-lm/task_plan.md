@@ -3,7 +3,7 @@
 - Job ID: sable-lm
 - Mode: standard
 - Started: 2026-12-17
-- Ship target: `sable-lm/` local project, no push until the CEO asks
+- Ship target: public GitHub repository `https://github.com/MichaelSwann2x/sable-lm` (push approved by the CEO)
 - State: COMPLETED
 
 ## CEO brief
@@ -35,7 +35,7 @@
 ## Open questions and blockers
 
 - None. Reading picked from the attached list: the "best pair for hiring" path, built as one original stack.
-- Push to GitHub and CV linking need CEO approval and were not done.
+- Public GitHub repository created and verified; CI passed on Python 3.10 and 3.14. CV updated with Sable LM and the technical skills used in the build.
 
 ## Verification log
 
@@ -48,18 +48,18 @@
 - Hygiene scan -> 0 matches.
 - Single independent audit -> findings fixed: tiny-temperature sampling stability and per-request error isolation, validation bits-per-byte ratio, HTTP 405 method fallback, 411 framing, keep-alive, SSE disconnect cancellation test, multi-token streaming stop test, tokenizer and corpus README edge-case wording.
 - `artifacts/carstair/sable-lm/ledger.json` -> 7 supported claims, 0 open.
+- GitHub publication -> https://github.com/MichaelSwann2x/sable-lm, public, initial commit `3f0c262`, remote SHA matched; Actions run 50015578988 passed on Python 3.10 and 3.14.
 
 ## Gaps
 
 - No GPU path; CPU only.
 - Model prose is structurally play-like but not fluent at this size.
 - No prefix sharing or eviction; blocks are reserved for `max_tokens` at admission.
-- No GitHub remote, push, or CV link; that needs CEO approval.
 
 ## CEO report
 
-- Result: Sable is a working NumPy GPT training stack and HTTP inference server with a trained 742,528-parameter Shakespeare checkpoint, measured training results, a live benchmark, 42 passing tests, and a README.
-- Proof: see Verification log and `artifacts/carstair/sable-lm/evidence.md`.
-- Gaps: CPU only; small model quality; no GPU kernels or prefix cache sharing; no push.
-- Decision: none required for local use. Say if you want a public repo, a push, or a larger model run.
-- Artifacts: `sable-lm/`, `checkpoints/sable-shakespeare/`, `README.md`, `artifacts/carstair/sable-lm/`.
+- Result: Sable is a working NumPy GPT training stack and HTTP inference server with a trained 742,528-parameter Shakespeare checkpoint, measured training results, a live benchmark, 42 passing tests, a README, and a public GitHub repository.
+- Proof: see Verification log, `artifacts/carstair/sable-lm/evidence.md`, and https://github.com/MichaelSwann2x/sable-lm.
+- Gaps: CPU only; small model quality; no GPU kernels or prefix cache sharing.
+- Decision: none required. Say if you want a larger model run, GPU kernels, or another repository published.
+- Artifacts: `sable-lm/`, `checkpoints/sable-shakespeare/`, `README.md`, `artifacts/carstair/sable-lm/`, `CV-2026-Updated.pdf` (workspace root).
