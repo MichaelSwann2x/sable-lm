@@ -62,4 +62,4 @@
 - Proof: see Verification log, `artifacts/carstair/sable-lm/evidence.md`, and https://github.com/MichaelSwann2x/sable-lm.
 - Gaps: CPU only; small model quality; no GPU kernels or prefix cache sharing.
 - Decision: none required. Say if you want a larger model run, GPU kernels, or another repository published.
-- Artifacts: `sable-lm/`, `checkpoints/sable-shakespeare/`, `README.md`, `artifacts/carstair/sable-lm/`, `CV-2026-Updated.pdf` (workspace root).
+- Artifacts: `sable-lm/`, `checkpoints/sable-shakespeare/`, `README.md`, `artifacts/carstair/sable-lm/`, `Michael-Manyewe-Fullstack.pdf` (workspace root).
