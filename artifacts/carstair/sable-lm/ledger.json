@@ -1,0 +1,61 @@
+{
+  "claims": [
+    {
+      "id": 1,
+      "claim": "42 tests pass on the final tree",
+      "evidence": "OPENBLAS_NUM_THREADS=4 python -m pytest -q -> 42 passed",
+      "status": "supported",
+      "source": "pytest output",
+      "ts": 1797495541.1155574
+    },
+    {
+      "id": 2,
+      "claim": "Training reached validation loss 3.8322 and 2.3776 validation bits per byte after 600 steps",
+      "evidence": "metrics.json: initial 6.9487, final 3.8322, perplexity 46.1627, validation bytes per token 2.3253, bits per byte 2.3776, 406.542 seconds",
+      "status": "supported",
+      "source": "checkpoints/sable-shakespeare/metrics.json",
+      "ts": 1797495541.2797222
+    },
+    {
+      "id": 3,
+      "claim": "Concurrency 8 reached 1519.878 tokens per second versus 564.246 at concurrency 1",
+      "evidence": "benchmark.json results: 0.5053 s vs 1.3611 s for 768 completion tokens; 2.6936x ratio",
+      "status": "supported",
+      "source": "artifacts/carstair/sable-lm/benchmark.json",
+      "ts": 1797495541.436468
+    },
+    {
+      "id": 4,
+      "claim": "Live HTTP server served completion and SSE streaming and returned 400 and 404 errors",
+      "evidence": "curl smoke on 127.0.0.1:8000: health 200, completion 40 tokens, stream 12 chunks plus DONE, over-limit 400, unknown route 404",
+      "status": "supported",
+      "source": "artifacts/carstair/sable-lm/serve.log and smoke output",
+      "ts": 1797495541.597554
+    },
+    {
+      "id": 5,
+      "claim": "All KV blocks were free after benchmark",
+      "evidence": "benchmark.json engine_metrics.kv_cache: 256 total blocks, 256 free, 0 in use; 32 of 32 completed",
+      "status": "supported",
+      "source": "artifacts/carstair/sable-lm/benchmark.json",
+      "ts": 1797495541.758911
+    },
+    {
+      "id": 6,
+      "claim": "Sample regenerates exactly with documented settings",
+      "evidence": "Engine generate finish_reason length, completion_tokens 80, text matches sample.txt after sampler fix",
+      "status": "supported",
+      "source": "sample verification run",
+      "ts": 1797495541.908908
+    },
+    {
+      "id": 7,
+      "claim": "Audit findings fixed and covered by tests",
+      "evidence": "tiny temperature 1e-310 succeeds and does not fail co-batched requests; validation bits per byte uses validation bytes per token; HEAD/TRACE/FOO return 405 JSON; missing and chunked bodies return 411; SSE disconnect cancellation releases blocks; multi-token streaming stop passes",
+      "status": "supported",
+      "source": "tests/test_sampling.py, tests/test_engine.py, tests/test_server.py, tests/test_checkpoint_train.py",
+      "ts": 1797495542.0744154
+    }
+  ],
+  "created": 1797495541.1155546
+}

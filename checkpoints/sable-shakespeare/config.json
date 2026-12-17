@@ -1,0 +1,12 @@
+{
+  "format_version": 1,
+  "model_name": "sable-shakespeare",
+  "model": {
+    "vocab_size": 1024,
+    "d_model": 128,
+    "n_layers": 3,
+    "n_heads": 4,
+    "max_seq_len": 128,
+    "dropout": 0.05
+  }
+}

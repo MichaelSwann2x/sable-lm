@@ -1,0 +1,60 @@
+trained tokenizer: vocab=1024 merges=767 saved to checkpoints\sable-shakespeare\tokenizer.json
+start: params=742,528 tokens=857,089 train_tokens=788,522 val_tokens=68,567 initial_val_loss=6.9487
+step    1/600 loss=6.9504 lr=0.00005 grad_norm=1.791 tok/s=743
+step   21/600 loss=6.4923 lr=0.00105 grad_norm=0.867 tok/s=2835
+step   41/600 loss=5.6688 lr=0.00205 grad_norm=0.644 tok/s=3021
+eval step   60 val_loss=4.9553 perplexity=141.92
+step   61/600 loss=5.1690 lr=0.00300 grad_norm=0.912 tok/s=2950
+step   81/600 loss=4.8291 lr=0.00299 grad_norm=0.562 tok/s=3032
+step  101/600 loss=4.6891 lr=0.00296 grad_norm=0.717 tok/s=3105
+eval step  120 val_loss=4.5145 perplexity=91.34
+step  121/600 loss=4.5863 lr=0.00292 grad_norm=0.662 tok/s=3042
+step  141/600 loss=4.4646 lr=0.00286 grad_norm=0.588 tok/s=3080
+step  161/600 loss=4.4353 lr=0.00278 grad_norm=0.607 tok/s=3115
+eval step  180 val_loss=4.3211 perplexity=75.27
+step  181/600 loss=4.3858 lr=0.00268 grad_norm=0.676 tok/s=3080
+step  201/600 loss=4.2833 lr=0.00258 grad_norm=0.605 tok/s=3096
+step  221/600 loss=4.2439 lr=0.00246 grad_norm=0.588 tok/s=3107
+eval step  240 val_loss=4.1744 perplexity=65.00
+step  241/600 loss=4.2287 lr=0.00233 grad_norm=0.631 tok/s=3074
+step  261/600 loss=4.1726 lr=0.00218 grad_norm=0.604 tok/s=3073
+step  281/600 loss=4.1953 lr=0.00204 grad_norm=0.679 tok/s=3074
+eval step  300 val_loss=4.0838 perplexity=59.37
+step  301/600 loss=4.1329 lr=0.00188 grad_norm=0.570 tok/s=3045
+step  321/600 loss=4.1019 lr=0.00173 grad_norm=0.582 tok/s=3046
+step  341/600 loss=4.0821 lr=0.00157 grad_norm=0.638 tok/s=3061
+eval step  360 val_loss=4.0051 perplexity=54.88
+step  361/600 loss=4.0423 lr=0.00142 grad_norm=0.636 tok/s=3033
+step  381/600 loss=4.0023 lr=0.00126 grad_norm=0.553 tok/s=3039
+step  401/600 loss=3.9887 lr=0.00112 grad_norm=0.607 tok/s=3037
+eval step  420 val_loss=3.9464 perplexity=51.75
+step  421/600 loss=3.9645 lr=0.00098 grad_norm=0.583 tok/s=3011
+step  441/600 loss=3.9688 lr=0.00084 grad_norm=0.634 tok/s=3023
+step  461/600 loss=3.9503 lr=0.00072 grad_norm=0.596 tok/s=3024
+eval step  480 val_loss=3.8947 perplexity=49.14
+step  481/600 loss=3.9381 lr=0.00062 grad_norm=0.600 tok/s=3012
+step  501/600 loss=3.8757 lr=0.00052 grad_norm=0.603 tok/s=3027
+step  521/600 loss=3.9036 lr=0.00044 grad_norm=0.653 tok/s=3039
+eval step  540 val_loss=3.8518 perplexity=47.08
+step  541/600 loss=3.8910 lr=0.00038 grad_norm=0.609 tok/s=3030
+step  561/600 loss=3.8847 lr=0.00034 grad_norm=0.639 tok/s=3038
+step  581/600 loss=3.8679 lr=0.00031 grad_norm=0.712 tok/s=3046
+step  600/600 loss=3.9127 lr=0.00030 grad_norm=0.593 tok/s=3055
+eval step  600 val_loss=3.8322 perplexity=46.16
+done: train_loss=3.9127 val_loss=3.8322 val_perplexity=46.16 elapsed=406.5s
+checkpoint saved to checkpoints\sable-shakespeare
+--- sample ---
+HAMLET.
+Was, I am in his peelses,
+The Near the sickeralt. This was,
+As you knownal, if they have not been.
+
+ Enter At.
+
+SCENE II.
+
+Enter Ca, Suy and NDius.
+
+Yorphnother.
+
+CINC

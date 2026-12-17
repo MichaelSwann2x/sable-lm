@@ -1,0 +1,26 @@
+== health ==
+{"status":"ok","model":"sable-shakespeare","max_context_len":128,"version":"0.1.0"}
+status=200
+== tiny temperature ==
+{"id":"cmpl-c11fd49168d84c75aac4c5c6","object":"text_completion","created":1797495614,"model":"sable-shakespeare","choices":[{"text":"en\nAnd I","index":0,"logprobs":null,"finish_reason":"length"}],"usage":{"prompt_tokens":2,"completion_tokens":4,"total_tokens":6},"timings":{"queue_ms":0.139,"time_to_first_token_ms":3.603,"total_ms":8.24,"tokens_per_second":493.766}}
+status=200
+== greedy ==
+{"id":"cmpl-0213ed114c584908ada21286","object":"text_completion","created":1797495614,"model":"sable-shakespeare","choices":[{"text":"en\nAnd I","index":0,"logprobs":null,"finish_reason":"length"}],"usage":{"prompt_tokens":2,"completion_tokens":4,"total_tokens":6},"timings":{"queue_ms":0.12,"time_to_first_token_ms":3.572,"total_ms":9.119,"tokens_per_second":444.494}}
+status=200
+== completion ==
+{"id":"cmpl-eb925849b1184627a63b6f51","object":"text_completion","created":1797495615,"model":"sable-shakespeare","choices":[{"text":"en in this,\nIncome to genixting condon a king,\nBut,\nAnd heelted to the King.\n\nAMN","index":0,"logprobs":null,"finish_reason":"length"}],"usage":{"prompt_tokens":14,"completion_tokens":40,"total_tokens":54},"timings":{"queue_ms":0.1,"time_to_first_token_ms":5.176,"total_ms":105.574,"tokens_per_second":379.24}}
+status=200
+== stream tail ==
+data: {"id":"cmpl-e0c592cf76b64da8bb9f0b23","object":"text_completion","created":1797495615,"model":"sable-shakespeare","choices":[{"text":"And","index":0,"logprobs":null,"finish_reason":"length"}]}
+
+data: [DONE]
+
+== head ==
+HTTP/1.1 405 Method Not Allowed
+Server: Sable/0.1.0
+Date: Thu, 17 Dec 2026 08:20:15 GMT
+== chunked ==
+{"error":{"message":"Transfer-Encoding is not supported; send Content-Length","type":"invalid_request_error","code":411}}
+status=411
+== metrics ==
+{"model":"sable-shakespeare","uptime_seconds":10.024,"requests":{"total":4,"completed":4,"failed":0,"cancelled":0},"tokens":{"prompt_total":32,"generated_total":60,"processed_total":88,"generated_per_second":5.986},"scheduler":{"steps":60,"avg_batch_size":1.0,"max_batch_size_observed":1,"queue_depth":0,"active_sequences":0,"token_budget":512},"latency":{"avg_time_to_first_token_ms":4.341,"avg_total_ms":38.591},"performance":{"forward_seconds":0.1107,"forward_tokens_per_second":795.069,"avg_step_ms":2.273},"kv_cache":{"total_blocks":256,"free_blocks":256,"in_use_blocks":0,"block_size":16,"capacity_tokens":4096},"config":{"max_batch_size":8,"block_size":16,"num_blocks":256,"token_budget":512,"max_context_len":128,"kv_cache_tokens":4096}}

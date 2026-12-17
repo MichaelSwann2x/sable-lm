@@ -1,0 +1,84 @@
+{
+  "checkpoint": "checkpoints/sable-shakespeare",
+  "model": "sable-shakespeare",
+  "settings": {
+    "requests_per_mode": 16,
+    "max_tokens": 48,
+    "max_batch_size": 8,
+    "block_size": 16,
+    "num_blocks": 256,
+    "token_budget": 512
+  },
+  "results": [
+    {
+      "concurrency": 1,
+      "requests": 16,
+      "wall_seconds": 1.3611,
+      "completion_tokens": 768,
+      "prompt_tokens": 206,
+      "tokens_per_second": 564.246,
+      "avg_latency_ms": 83.926,
+      "p50_latency_ms": 79.328,
+      "p95_latency_ms": 104.249
+    },
+    {
+      "concurrency": 8,
+      "requests": 16,
+      "wall_seconds": 0.5053,
+      "completion_tokens": 768,
+      "prompt_tokens": 206,
+      "tokens_per_second": 1519.878,
+      "avg_latency_ms": 244.985,
+      "p50_latency_ms": 243.102,
+      "p95_latency_ms": 256.353
+    }
+  ],
+  "engine_metrics": {
+    "model": "sable-shakespeare",
+    "uptime_seconds": 1.884,
+    "requests": {
+      "total": 32,
+      "completed": 32,
+      "failed": 0,
+      "cancelled": 0
+    },
+    "tokens": {
+      "prompt_total": 412,
+      "generated_total": 1536,
+      "processed_total": 1916,
+      "generated_per_second": 815.443
+    },
+    "scheduler": {
+      "steps": 866,
+      "avg_batch_size": 1.774,
+      "max_batch_size_observed": 8,
+      "queue_depth": 0,
+      "active_sequences": 0,
+      "token_budget": 512
+    },
+    "latency": {
+      "avg_time_to_first_token_ms": 12.668,
+      "avg_total_ms": 157.425
+    },
+    "performance": {
+      "forward_seconds": 1.3597,
+      "forward_tokens_per_second": 1409.151,
+      "avg_step_ms": 1.691
+    },
+    "kv_cache": {
+      "total_blocks": 256,
+      "free_blocks": 256,
+      "in_use_blocks": 0,
+      "block_size": 16,
+      "capacity_tokens": 4096
+    },
+    "config": {
+      "max_batch_size": 8,
+      "block_size": 16,
+      "num_blocks": 256,
+      "token_budget": 512,
+      "max_context_len": 128,
+      "kv_cache_tokens": 4096
+    }
+  }
+}
